@@ -7,7 +7,10 @@ workflows:
       app_store_connect: codemagic
     environment:
       node: 22
-      xcode: latest
+      # Xcode 26, не latest: с SDK iOS 27 приложение без сцен (UIScene) падает при запуске на iOS 27 —
+      # сборка 16 от 30.11 (Xcode 27.2), сбой в _UIApplicationEvaluateRuntimeIssueForNoSceneLifecycleAdoption.
+      # Вернуть latest после перехода на Capacitor 8.5+ со сценами (capacitorjs.com/docs/updating/8-5).
+      xcode: 26.6
       cocoapods: default
       ios_signing:
         distribution_type: app_store
