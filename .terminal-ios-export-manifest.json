@@ -20,6 +20,7 @@
     "ios/App/App/chat_message.wav",
     "ios/App/App/ChatSecureStoragePlugin.swift",
     "ios/App/App/Info.plist",
+    "ios/App/App/SceneDelegate.swift",
     "ios/App/App/TerminalBridgeViewController.swift",
     "ios/App/Podfile",
     "package.json",
